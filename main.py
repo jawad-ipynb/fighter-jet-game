@@ -1,4 +1,4 @@
-from game import Game
+from themes import ThemedGame
 
 if __name__ == "__main__":
-    Game().run()
+    ThemedGame().run()
